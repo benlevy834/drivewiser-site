@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DriveWiser · זה לא רק בתיאוריה</title>
+<meta name="description" content="DriveWiser: משחק נהיגה תלת־ממדי בעיר ישראלית. שאלות התיאוריה הרשמיות קופצות בדיוק איפה שהן קורות בכביש. לאנדרואיד ולמחשב, בקרוב.">
+<meta name="theme-color" content="#F5F6FB">
+<link rel="icon" type="image/png" href="assets/app-icon-192.png">
+<link rel="apple-touch-icon" href="assets/app-icon-light.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="DriveWiser · זה לא רק בתיאוריה">
+<meta property="og:description" content="משחק נהיגה בעיר ישראלית. שאלות התיאוריה הרשמיות קופצות ליד התמרור, בכיכר ובמעבר החצייה.">
+<!-- TODO: replace with the absolute URL once hosting is decided -->
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/poster-hero.jpg">
+<link rel="stylesheet" href="style.css">
+<script>
+document.documentElement.classList.add('js');
+if(location.search.indexOf('static')>-1||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('still');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <img class="topbar-logo" src="assets/wordmark-dark-400.png" width="400" height="77" alt="DriveWiser">
+    <a class="btn btn-sm" href="mailto:drivewiser.il@gmail.com?subject=%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%9B%D7%A9DriveWiser%20%D7%99%D7%95%D7%A6%D7%90&body=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%99%D7%99%D7%9C%20%D7%9B%D7%A9%D7%94%D7%9E%D7%A9%D7%97%D7%A7%20%D7%99%D7%95%D7%A6%D7%90.">עדכנו אותי כשזה יוצא</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero-sky" src="assets/hero-bg.jpg" width="1600" height="900" alt="" fetchpriority="low">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-title" class="slogan">זה לא רק<br>בתיאוריה</h1>
+      <p class="lead">משחק נהיגה תלת־ממדי בעיר ישראלית. שאלות מבחן התיאוריה קופצות בדיוק איפה שהן קורות: ליד התמרור, בכיכר, לפני מעבר החצייה.</p>
+      <div class="cta-block" id="hero-cta">
+        <a class="btn btn-lg" href="mailto:drivewiser.il@gmail.com?subject=%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%9B%D7%A9DriveWiser%20%D7%99%D7%95%D7%A6%D7%90&body=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%99%D7%99%D7%9C%20%D7%9B%D7%A9%D7%94%D7%9E%D7%A9%D7%97%D7%A7%20%D7%99%D7%95%D7%A6%D7%90.">עדכנו אותי כשזה יוצא</a>
+        <p class="cta-note">המשחק עוד לא יצא. שולחים מייל, ונכתוב כשאפשר להוריד לאנדרואיד ולמחשב.</p>
+      </div>
+      <p class="proof"><span class="proof-num">1,802</span> שאלות מהמאגר הרשמי של משרד התחבורה והבטיחות בדרכים</p>
+    </div>
+
+    <figure class="hero-media">
+      <div class="clip clip-hero">
+        <video class="lazyclip" data-src="assets/clip-hero.mp4" poster="assets/poster-hero.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="קטע מהמשחק: בזמן נסיעה ברחוב קופצת שאלה על תמרור 30, נבחרת התשובה הנכונה ומופיע הכלל של התמרור"></video>
+        <button class="clip-toggle" type="button" aria-label="עצירת הסרטון" hidden></button>
+      </div>
+      <figcaption>ככה זה נראה במשחק: השאלה נפתחת בדרך אל התמרור.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="intro-title">
+  <div class="wrap narrow">
+    <h2 id="intro-title">לומדים את החוק במקום שבו הוא חל</h2>
+    <p>בספר, תמרור הוא ציור קטן ליד שאלה. ב־DriveWiser נוסעים לקראתו, עונים, וממשיכים לנסוע. כל כלל מתחבר למקום שבו פוגשים אותו בכביש.</p>
+  </div>
+</section>
+
+<section class="route" aria-labelledby="route-title">
+  <div class="wrap">
+    <h2 id="route-title" class="route-title">נסיעה אחת בעיר, והשאלות מחכות בדרך</h2>
+    <ol class="stops">
+      <li class="stop">
+        <div class="stop-media">
+          <div class="clip">
+            <video class="lazyclip" data-src="assets/clip-tip.mp4" poster="assets/poster-tip.jpg" width="960" height="540" muted loop playsinline preload="none" aria-label="קטע מהמשחק: שאלה על עצירה ליד מעבר חצייה, טעות מסומנת בוורוד, התשובה הנכונה בתכלת, ומופיע הכלל"></video>
+            <button class="clip-toggle" type="button" aria-label="עצירת הסרטון" hidden></button>
+          </div>
+        </div>
+        <div class="stop-text">
+          <p class="place">לפני מעבר החצייה</p>
+          <h3>אחרי כל תשובה, רואים את התשובה הנכונה ואת הכלל</h3>
+          <p>המשחק מסמן את התשובה הנכונה ומציג את הכלל שמאחוריה במשפט אחד. אחר כך הנסיעה ממשיכה מאותה נקודה.</p>
+        </div>
+      </li>
+      <li class="stop">
+        <div class="stop-media">
+          <div class="clip">
+            <video class="lazyclip" data-src="assets/clip-praise.mp4" poster="assets/poster-praise.jpg" width="960" height="540" muted loop playsinline preload="none" aria-label="קטע מהמשחק: אחרי יציאה מכיכר מופיעה ההודעה: יפה! נתת זכות קדימה ויצאת ביציאה הנכונה"></video>
+            <button class="clip-toggle" type="button" aria-label="עצירת הסרטון" hidden></button>
+          </div>
+        </div>
+        <div class="stop-text">
+          <p class="place">בכיכר</p>
+          <h3>נוהגים נכון, ומקבלים על זה כוכב</h3>
+          <p>המשחק שם לב גם לנהיגה עצמה. נותנים זכות קדימה בכיכר או נשארים מאחור באזור שאסור לעקוף בו, ומקבלים מחמאה וכוכב.</p>
+        </div>
+      </li>
+      <li class="stop">
+        <div class="stop-media">
+          <div class="clip">
+            <video class="lazyclip" data-src="assets/clip-rare.mp4" poster="assets/poster-rare.jpg" width="960" height="540" muted loop playsinline preload="none" aria-label="קטע מהמשחק: תמרור נדיר מופיע בצד הדרך ונפתחת שאלת בונוס עם ארבע תשובות"></video>
+            <button class="clip-toggle" type="button" aria-label="עצירת הסרטון" hidden></button>
+          </div>
+        </div>
+        <div class="stop-text">
+          <p class="place">תמרור נדיר בהמשך</p>
+          <h3>תמרורים שכמעט לא רואים, עם שאלת בונוס</h3>
+          <p>מדי פעם מופיע בדרך תמרור שקשה לפגוש בעיר רגילה. תשובה נכונה שווה שני כוכבים, וטעות לא עולה כלום.</p>
+        </div>
+      </li>
+      <li class="stop">
+        <div class="stop-media">
+          <div class="clip">
+            <video class="lazyclip" data-src="assets/clip-light.mp4" poster="assets/poster-light.jpg" width="960" height="540" muted loop playsinline preload="none" aria-label="קטע מהמשחק: נדלקת נורית בדוק מנוע, והמשחק מציע לעצור במוסך קרוב"></video>
+            <button class="clip-toggle" type="button" aria-label="עצירת הסרטון" hidden></button>
+          </div>
+          <img class="inset" src="assets/shot-moti.jpg" width="1280" height="720" loading="lazy" alt="צילום מסך: מוטי המכונאי במוסך, עם כרטיס פתיחה לשלוש שאלות קצרות על הנורית">
+        </div>
+        <div class="stop-text">
+          <p class="place">נורית בלוח המחוונים</p>
+          <h3>נורה נדלקה? עוצרים במוסך של מוטי</h3>
+          <p>באמצע הנסיעה יכולה להידלק נורית אזהרה. נכנסים למוסך, ומוטי המכונאי שואל שלוש שאלות קצרות על מה שהיא אומרת.</p>
+        </div>
+      </li>
+      <li class="stop">
+        <div class="stop-media">
+          <div class="shot"><img src="assets/shot-report2.jpg" width="1280" height="720" loading="lazy" alt="צילום מסך: סיכום הנסיעה, שלושה כוכבים מתוך שלושה, התמרורים שהצליחו, עלייה לשלב 4 ומה כדאי לחזק"></div>
+        </div>
+        <div class="stop-text">
+          <p class="place">סוף הנסיעה</p>
+          <h3>דוח קצר אחרי כל נסיעה</h3>
+          <p>כוכבים, התמרורים שהצליחו ומה כדאי לחזק בפעם הבאה. אוספים כוכבים ועולים שלבים.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="midcta" aria-labelledby="mid-title">
+  <div class="wrap midcta-in">
+    <div>
+      <h2 id="mid-title">רוצים לנסוע בעיר הזאת?</h2>
+      <p>המשחק בפיתוח. כשהוא יוצא, נשלח מייל.</p>
+    </div>
+    <a class="btn btn-lg" href="mailto:drivewiser.il@gmail.com?subject=%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%9B%D7%A9DriveWiser%20%D7%99%D7%95%D7%A6%D7%90&body=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%99%D7%99%D7%9C%20%D7%9B%D7%A9%D7%94%D7%9E%D7%A9%D7%97%D7%A7%20%D7%99%D7%95%D7%A6%D7%90.">עדכנו אותי כשזה יוצא</a>
+  </div>
+</section>
+
+<section class="bank" aria-labelledby="bank-title">
+  <div class="wrap bank-grid">
+    <div class="bank-figure" aria-hidden="true">1,802</div>
+    <div class="bank-text">
+      <h2 id="bank-title">השאלות מגיעות מהמאגר הרשמי</h2>
+      <p>1,802 שאלות מהמאגר של משרד התחבורה והבטיחות בדרכים, כפי שהוא מתפרסם באתר data.gov.il ברישיון CC-BY. אותו מאגר שממנו לומדים לתיאוריה.</p>
+    </div>
+  </div>
+</section>
+
+<section class="film" aria-labelledby="film-title">
+  <div class="wrap">
+    <div class="film-head">
+      <h2 id="film-title">דקה אחת בתוך המשחק</h2>
+      <p>סרטון קצר עם קריינות בעברית. כדאי להפעיל עם סאונד.</p>
+    </div>
+    <!-- YOUTUBE: put the video ID (the part after "v=" in the YouTube link) in data-yt below.
+         Click-to-load: nothing is fetched from YouTube until the visitor presses play (youtube-nocookie).
+         While data-yt is empty, the button plays the local assets/promo.mp4 instead (preview only; drop the file before hosting). -->
+    <div class="film-box">
+      <button type="button" class="yt-facade" data-yt="1CKTtil_7H8" aria-label="הפעלת סרטון ההיכרות של DriveWiser">
+        <img src="assets/poster.jpg" alt="" width="1280" height="720" loading="lazy">
+        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><rect width="68" height="48" rx="14" fill="#FFB81C"/><path d="M27 15 L47 24 L27 33 Z" fill="#12162E"/></svg></span>
+      </button>
+    </div>
+    <script>
+    document.querySelectorAll('.yt-facade').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var id = (b.dataset.yt || '').trim(), el;
+        if (id) {
+          el = document.createElement('iframe');
+          el.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&modestbranding=1&hl=he';
+          el.title = 'סרטון ההיכרות של DriveWiser';
+          el.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+          el.allowFullscreen = true;
+        } else {
+          el = document.createElement('video');
+          el.src = b.dataset.local; el.controls = true; el.autoplay = true; el.playsInline = true;
+          el.setAttribute('aria-label', 'סרטון ההיכרות של DriveWiser');
+        }
+        el.className = 'yt-frame';
+        b.replaceWith(el);
+        if (el.focus) el.focus();
+      });
+    });
+    </script>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="faq-head">
+      <h2 id="faq-title">שאלות שהורים שואלים</h2>
+      <p>ומה שנהגים חדשים רוצים לדעת לפני שמתחילים.</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>מתי המשחק יוצא?</summary>
+        <p>הוא עדיין לא יצא, ותאריך סופי עוד לא נקבע. מי ששולח לנו מייל יקבל עדכון כשאפשר להוריד.</p>
+      </details>
+      <details>
+        <summary>כמה זה עולה?</summary>
+        <p>המחיר עוד לא נקבע. נעדכן במייל לפני היציאה.</p>
+      </details>
+      <details>
+        <summary>על אילו מכשירים זה עובד?</summary>
+        <p>טלפון אנדרואיד ומחשב.</p>
+      </details>
+      <details>
+        <summary>השאלות באמת רשמיות?</summary>
+        <p>כן. השאלות לקוחות מהמאגר הרשמי של משרד התחבורה והבטיחות בדרכים: 1,802 שאלות שמתפרסמות ב־data.gov.il ברישיון CC-BY.</p>
+      </details>
+      <details>
+        <summary>זה מתאים ללמידה למבחן?</summary>
+        <p>המשחק מתרגל את שאלות המאגר בתוך מצבים בכביש, ואחרי כל תשובה מראה את התשובה הנכונה ואת הכלל שמאחוריה. הוא תרגול נוסף, ולא מחליף שיעורי נהיגה עם מורה מוסמך.</p>
+      </details>
+      <details>
+        <summary>זה משחק של משרד התחבורה?</summary>
+        <p>לא. DriveWiser הוא משחק עצמאי. הוא משתמש בשאלות הציבוריות של המשרד לפי תנאי הרישיון.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="final" aria-labelledby="final-title">
+  <div class="wrap">
+    <div class="final-card">
+      <img class="final-icon" src="assets/app-icon-192.png" width="192" height="192" loading="lazy" alt="">
+      <h2 id="final-title">זה לא רק בתיאוריה</h2>
+      <p>שולחים מייל אחד, ונכתוב כשהמשחק יוצא.</p>
+      <a class="btn btn-lg" href="mailto:drivewiser.il@gmail.com?subject=%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%9B%D7%A9DriveWiser%20%D7%99%D7%95%D7%A6%D7%90&body=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%99%D7%99%D7%9C%20%D7%9B%D7%A9%D7%94%D7%9E%D7%A9%D7%97%D7%A7%20%D7%99%D7%95%D7%A6%D7%90.">עדכנו אותי כשזה יוצא</a>
+      <p class="final-mail">או לכתוב ישירות: <a href="mailto:drivewiser.il@gmail.com" dir="ltr">drivewiser.il@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/lockup-dark-400.png" width="400" height="83" loading="lazy" alt="DriveWiser">
+    <p>שאלות: משרד התחבורה והבטיחות בדרכים, דרך data.gov.il (CC-BY). DriveWiser הוא משחק עצמאי.</p>
+    <p>© DriveWiser</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock" aria-hidden="true">
+  <a class="btn btn-dock" tabindex="-1" href="mailto:drivewiser.il@gmail.com?subject=%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%9B%D7%A9DriveWiser%20%D7%99%D7%95%D7%A6%D7%90&body=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9E%D7%99%D7%99%D7%9C%20%D7%9B%D7%A9%D7%94%D7%9E%D7%A9%D7%97%D7%A7%20%D7%99%D7%95%D7%A6%D7%90.">עדכנו אותי כשזה יוצא</a>
+</div>
+
+<script>
+(function(){
+  var still=document.documentElement.classList.contains('still');
+  var clips=[].slice.call(document.querySelectorAll('video.lazyclip'));
+
+  function load(v){if(!v.src){v.src=v.dataset.src}}
+  function setBtn(v){var b=v.parentNode.querySelector('.clip-toggle');if(!b)return;
+    var p=v.paused;b.classList.toggle('is-paused',p);b.setAttribute('aria-label',p?'הפעלת הסרטון':'עצירת הסרטון')}
+
+  clips.forEach(function(v){
+    var b=v.parentNode.querySelector('.clip-toggle');
+    if(still||!b)return;           /* still mode: posters only */
+    b.hidden=false;
+    b.addEventListener('click',function(){
+      if(v.paused){v.dataset.user='';load(v);v.play().catch(function(){})}else{v.dataset.user='paused';v.pause()}
+    });
+    v.addEventListener('play',function(){setBtn(v)});
+    v.addEventListener('pause',function(){setBtn(v)});
+  });
+
+  if(!still&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){
+      var v=x.target;
+      if(x.isIntersecting){if(v.dataset.user!=='paused'){load(v);v.play().catch(function(){})}}
+      else if(v.src){v.pause()}
+    })},{rootMargin:'200px 0px'});
+    clips.forEach(function(v){io.observe(v)});
+  }
+
+  /* mobile sticky CTA: shown after the hero CTA leaves the screen, hidden at the final CTA */
+  var dock=document.getElementById('dock'),hero=document.getElementById('hero-cta'),fin=document.getElementById('final');
+  if(dock&&'IntersectionObserver' in window){
+    var heroGone=false,finIn=false;
+    function upd(){var on=heroGone&&!finIn;dock.classList.toggle('on',on);dock.setAttribute('aria-hidden',on?'false':'true');
+      dock.querySelector('a').tabIndex=on?0:-1}
+    new IntersectionObserver(function(e){heroGone=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;upd()}).observe(hero);
+    new IntersectionObserver(function(e){finIn=e[0].isIntersecting;upd()}).observe(fin);
+  }
+})();
+</script>
+</body>
+</html>
